@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Profile card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Kumbh+Sans:wght@100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Kumbh Sans", sans-serif;
+    }
+
+    body {
+      background-color: hsl(185, 75%, 39%);
+      overflow: hidden;
+    }
+
+    /* Start Background Pattern */
+    .bg-top {
+      width: 60%;
+      position: absolute;
+      top: -70%;
+      left: -8%;
+    }
+
+    .bg-bottom {
+      width: 60%;
+      position: absolute;
+      bottom: -70%;
+      right: -8%;
+    }
+
+    @media (max-width: 1440px) {
+      .bg-top {
+        width: 60%;
+        position: absolute;
+        top: -80%;
+        left: -10%;
+      }
+
+      .bg-bottom {
+        width: 60%;
+        position: absolute;
+        bottom: -85%;
+        right: -8%;
+      }
+    }
+
+    @media (max-width: 375px) {
+      .bg-top {
+        width: 110%;
+        position: absolute;
+        top: -25%;
+        left: -50%;
+      }
+
+      .bg-bottom {
+        width: 130%;
+        position: absolute;
+        bottom: -25%;
+        right: -90%;
+      }
+    }
+
+    /* Start Container */
+    .container {
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Start Card */
+    .card {
+      width: 300px;
+      height: 330px;
+      background: white;
+      z-index: 1;
+      overflow: hidden;
+      border-radius: 10px;
+      position: relative;
+    }
+
+    .bc-card {
+      width: 100%;
+      height: 33%;
+    }
+
+    .victor {
+      border-radius: 50%;
+      display: block;
+      margin: auto;
+      border: 5px solid white;
+      margin-top: -10%;
+      position: sticky;
+    }
+
+    .name {
+      width: fit-content;
+      display: block;
+      margin: auto;
+      margin-top: 5%;
+      font-size: 18px;
+      font-weight: 400;
+      color: hsl(227, 10%, 46%);
+    }
+
+    .name span {
+      font-weight: 700;
+      color: hsl(229, 23%, 23%);
+    }
+
+    .country {
+      width: fit-content;
+      display: block;
+      margin: auto;
+      margin-top: 3%;
+      font-size: 14px;
+      color: hsl(227, 10%, 46%);
+      font-weight: 400;
+    }
+
+    .fotter {
+      width: 100%;
+      height: 22.5%;
+      margin-top: 5%;
+      border-top: 1px solid hsla(0, 0%, 59%, 0.5);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    .info {
+      flex: 1;
+      text-align: center;
+      font-size: 12px;
+      color: hsl(0, 0%, 59%);
+      font-weight: 400;
+    }
+
+    .info span {
+      font-size: 16px;
+      font-weight: 700;
+      color: hsl(229, 23%, 23%);
+    }
+
+    @media (max-width: 1440px) {
+      .card {
+        width: 22%;
+      }
+
+      .victor {
+        margin-top: -18%;
+      }
+
+      .fotter {
+        margin-top: 7%;
+        height: 24.5%;
+      }
+    }
+
+    @media (max-width: 375px) {
+
+      .card {
+        width: 90%;
+        height: 60vh;
+      }
+
+      .bc-card {
+        height: 34%;
+      }
+
+      .victor {
+        width: 35%;
+        margin-top: -18%;
+      }
+
+      .name {
+        font-size: 20px;
+      }
+
+      .country {
+        font-size: 15px;
+      }
+
+      .fotter {
+        margin-top: 7%;
+        height: 24.5%;
+      }
+
+      .info {
+        font-size: 14px;
+      }
+
+      .info span {
+        font-size: 20px;
+      }
+    }
+
+    .attribution {
+      text-align: center;
+      width: fit-content;
+      display: block;
+      margin: auto;
+      position: absolute;
+      bottom: 5%;
+      font-size: 14px;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Start Background Pattern -->
+  <img src="images/bg-pattern-top.svg" alt="bg-pattern-top" class="bg-top">
+  <img src="images/bg-pattern-bottom.svg" alt="bg-pattern-bottom" class="bg-bottom">
+
+  <!-- Start Container -->
+  <div class="container">
+    <!-- Start Card -->
+    <div class="card">
+      <img src="images/bg-pattern-card.svg" alt="bg-pattern-card" class="bc-card">
+      <img src="images/image-victor.jpg" alt="image-victor" class="victor">
+
+      <p class="name"><span>Victor Crest</span> 26</p>
+      <p class="country">London</p>
+
+      <div class="fotter">
+        <p class="info"><span>80K</span><br>Followers</p>
+        <p class="info"><span>803K</span><br>Likes</p>
+        <p class="info"><span>1.4K</span><br>Photos</p>
+      </div>
+    </div>
+    <!-- End Card -->
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+      Coded by <a href="#">Omar Ahmed</a>.
+    </div>
+  </div>
+  <!-- End Container -->
+
+</body>
+
+</html>
